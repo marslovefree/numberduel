@@ -1,0 +1,17 @@
+{
+  "name": "@numberduel/game-engine",
+  "version": "0.1.0",
+  "description": "Game logic for Number Duel math games — 24 Game and 2048 modules",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "keywords": ["math", "game", "puzzle", "24-game", "2048", "education"],
+  "license": "MIT",
+  "homepage": "https://numberduel.mathmindpuzzles.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/numberduel"
+  }
+}
